@@ -18,8 +18,8 @@ Welcome! This small React + Vite app shows current weather for any city — type
 A visual snapshot of the app, highlighting the design, layout, and user experience.
 
 <img src="./src/assets/app_preview1.png" style="padding-left: 18px;" width="auto"/>
-<img src="./src/assets/app_preview2.png" style="padding-left: 18px;" width="250"/>
-<img src="./src/assets/app_preview3.png" style="padding-left: 18px;" width="200"/>
+<img src="./src/assets/app_preview2.png" style="padding-left: 18px;" width="auto"/>
+<img src="./src/assets/app_preview3.png" style="padding-left: 18px;" width="auto"/>
 
 ## Key Learnings
 
