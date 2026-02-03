@@ -19,7 +19,7 @@ A visual snapshot of the app, highlighting the design, layout, and user experien
 
 <img src="./src/assets/app_preview1.png" style="padding-left: 18px;" width="auto"/>
 <img src="./src/assets/app_preview2.png" style="padding-left: 18px;" width="250"/>
-<img src="./src/assets/app_preview3.png" style="padding-left: 18px;" width="300"/>
+<img src="./src/assets/app_preview3.png" style="padding-left: 18px;" width="200"/>
 
 ## Key Learnings
 
